@@ -1,5 +1,8 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.cutef3d.ru
+Host: https://www.cutef3d.ru
+Sitemap: https://www.cutef3d.ru/sitemap.xml
+
+
 
